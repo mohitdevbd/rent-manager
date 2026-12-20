@@ -112,7 +112,7 @@ const Login = () => {
 
       toast({
         title: language === 'en' ? "Welcome!" : "স্বাগতম!",
-        description: language === 'en' ? `Welcome back, Demo Alex!` : `স্বাগতম, Demo Alex!`,
+        description: language === 'en' ? `Welcome back, Alex!` : `স্বাগতম, Alex!`,
       });
       navigate('/tenant/dashboard');
     } catch {
@@ -154,7 +154,7 @@ const Login = () => {
               <DoorOpen className="h-9 w-9 text-primary-foreground" />
             </motion.div>
           </div>
-          <h1 className="text-3xl font-bold text-foreground">ডেমো ভবন</h1>
+          <h1 className="text-3xl font-bold text-foreground">নমুনা ভবন</h1>
           <p className="text-lg font-medium text-primary mt-1">Rent Management</p>
           <p className="text-muted-foreground text-sm mt-1">
             {language === 'en' ? 'Your trusted rental management solution' : 'আপনার বিশ্বস্ত ভাড়া ব্যবস্থাপনা সিস্টেম'}
@@ -225,7 +225,7 @@ const Login = () => {
               <CardHeader>
                 <CardTitle>{language === 'en' ? 'Owner Login' : 'মালিক লগইন'}</CardTitle>
                 <CardDescription>
-                  {language === 'en' ? 'Enter your owner password to access the dashboard' : 'ড্যাশবোর্ড অ্যাক্সেস করতে আপনার ডেমো · demo-only'}
+                  {language === 'en' ? 'Enter your owner password to access the dashboard' : 'ড্যাশবোর্ড অ্যাক্সেস করতে আপনার নমুনা · sample-only'}
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -238,7 +238,7 @@ const Login = () => {
                     <Input
                       id="owner-password"
                       type="password"
-                      placeholder={language === 'en' ? 'Demo · demo-only' : 'ডেমো · demo-only'}
+                      placeholder={language === 'en' ? 'sample-only' : 'নমুনা · sample-only'}
                       value={ownerPassword}
                       onChange={(e) => setOwnerPassword(e.target.value)}
                       className="pl-10 h-11"

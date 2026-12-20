@@ -59,7 +59,7 @@ export const SidebarContent = ({ onNavigate }: SidebarContentProps) => {
             <DoorOpen className="h-5 w-5 text-primary-foreground" />
           </div>
           <div className="flex flex-col">
-            <span className="text-lg font-bold text-foreground leading-tight">ডেমো ভবন</span>
+            <span className="text-lg font-bold text-foreground leading-tight">নমুনা ভবন</span>
             <span className="text-xs text-primary font-medium leading-tight">Rent Management</span>
           </div>
         </div>

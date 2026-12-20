@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState, useEffect, ReactNode } from
 
 type Language = 'en' | 'bn';
 
-const LANGUAGE_STORAGE_KEY = 'demo_rentflow_language';
+const LANGUAGE_STORAGE_KEY = 'sample_rentflow_language';
 
 interface Translations {
   [key: string]: {
@@ -187,8 +187,8 @@ const translations: Translations = {
   landingFeatureTenantPortal: { en: 'Tenant Portal', bn: 'ভাড়াটে পোর্টাল' },
   landingFeatureTenantPortalDesc: { en: 'Tenants can log in to view their dues, payment history, and electricity bills.', bn: 'ভাড়াটেরা তাদের বকেয়া, পেমেন্ট ইতিহাস এবং বিদ্যুৎ বিল দেখতে লগইন করতে পারেন।' },
   landingCtaTitle: { en: 'Ready to simplify your rent management?', bn: 'আপনার ভাড়া ব্যবস্থাপনা সহজ করতে প্রস্তুত?' },
-  landingCtaSubtitle: { en: 'Join property owners who trust Demo Residences for hassle-free rental management.', bn: 'ঝামেলামুক্ত ভাড়া ব্যবস্থাপনার জন্য ডেমো ভবনতে বিশ্বাস রাখুন।' },
-  landingFooter: { en: '© 2025 Demo Residences. All rights reserved.', bn: '© ২০২৫ ডেমো ভবন। সর্বস্বত্ব সংরক্ষিত।' },
+  landingCtaSubtitle: { en: 'Join property owners who trust Residence Manager for hassle-free rental management.', bn: 'ঝামেলামুক্ত ভাড়া ব্যবস্থাপনার জন্য নমুনা ভবনতে বিশ্বাস রাখুন।' },
+  landingFooter: { en: '© 2025 Residence Manager. All rights reserved.', bn: '© ২০২৫ নমুনা ভবন। সর্বস্বত্ব সংরক্ষিত।' },
   landingOwner: { en: 'For Property Owners', bn: 'সম্পত্তির মালিকদের জন্য' },
   landingTenant: { en: 'For Tenants', bn: 'ভাড়াটেদের জন্য' },
 };
@@ -203,7 +203,7 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 
 const loadLanguageFromStorage = (): Language => {
   try {
-    const stored = localStorage.getItem('portfolio-demo:'+LANGUAGE_STORAGE_KEY);
+    const stored = localStorage.getItem('portfolio-sample:'+LANGUAGE_STORAGE_KEY);
     if (stored === 'en' || stored === 'bn') {
       return stored;
     }
@@ -219,7 +219,7 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);
     try {
-      localStorage.setItem('portfolio-demo:'+LANGUAGE_STORAGE_KEY, lang);
+      localStorage.setItem('portfolio-sample:'+LANGUAGE_STORAGE_KEY, lang);
     } catch (error) {
       console.error('Failed to save language to storage:', error);
     }

@@ -239,7 +239,7 @@ const Tenants = () => {
                     type="email"
                     value={formData.email}
                     onChange={(e) => setFormData(prev => ({ ...prev, email: e.target.value }))}
-                    placeholder="demo@example.invalid"
+                    placeholder="sample@example.invalid"
                     className="h-11"
                   />
                 </div>

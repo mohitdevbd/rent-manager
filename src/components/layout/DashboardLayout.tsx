@@ -29,7 +29,7 @@ export const DashboardLayout = ({ children }: DashboardLayoutProps) => {
           <button onClick={() => setOpen(true)} className="p-2 rounded-lg text-muted-foreground hover:bg-accent">
             <Menu className="h-5 w-5" />
           </button>
-          <span className="ml-2 text-sm font-bold text-foreground">ডেমো ভবন</span>
+          <span className="ml-2 text-sm font-bold text-foreground">নমুনা ভবন</span>
         </motion.header>
       )}
 
