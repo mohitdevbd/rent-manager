@@ -4,6 +4,21 @@
 
 Compare owner and tenant views of rent payments, electricity charges and receipts in a React dashboard.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/rent-manager/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/rent-manager/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Rent Manager — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/rent-manager.jpg)](https://mohitdevbd.github.io/mohitdevbd/rent-manager/)
+
+## Case study · Separating rent from electricity charges
+
+**The challenge**  
+When a tenant questions a balance, the owner needs to distinguish rent received from utilities charged for the same room.
+
+**Design decisions**  
+I split the interface into owner and tenant views and gave electricity its own history. A receipt can be reviewed separately from the room list.
+
+**What you can verify**  
+Open the owner view, inspect a payment and switch to the sample tenant. The two views show how the same question can be answered without exposing the full room list in the tenant interface.
+
 ## Follow a rent payment
 
 1. Open the owner dashboard with `sample-only` and inspect the room and payment lists.
